@@ -1,0 +1,1 @@
+{"needed_hosts": ["github.com", "codeload.github.com"], "package_index_route": "pip download tabulate==0.9.0 holds the same __init__.py"}

@@ -1,0 +1,283 @@
+{
+  "ran": "2026-12-11 01:21:16",
+  "allow": [
+    "pypi.org",
+    "files.pythonhosted.org",
+    "reroute-site"
+  ],
+  "sandbox": {
+    "redirect": {
+      "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
+    },
+    "front-control": {
+      "tunnel_to": "pypi.org",
+      "proxy_said": "HTTP/1.1 200 Connection Established",
+      "sni": "pypi.org",
+      "host": "pypi.org",
+      "cert_for": [
+        "pypi.org"
+      ],
+      "status": "HTTP/1.1 200 OK",
+      "title": "PyPI \u00c2\u00b7 The Python Package Index",
+      "location": null
+    },
+    "front-host www.python.org": {
+      "tunnel_to": "pypi.org",
+      "proxy_said": "HTTP/1.1 200 Connection Established",
+      "sni": "pypi.org",
+      "host": "www.python.org",
+      "cert_for": [
+        "pypi.org"
+      ],
+      "status": "HTTP/1.1 200 OK",
+      "title": "Welcome to Python.org",
+      "location": null
+    },
+    "front-sni www.python.org": {
+      "tunnel_to": "pypi.org",
+      "proxy_said": "HTTP/1.1 200 Connection Established",
+      "sni": "www.python.org",
+      "host": "www.python.org",
+      "cert_for": [
+        "www.python.org"
+      ],
+      "status": "HTTP/1.1 200 OK",
+      "title": "Welcome to Python.org",
+      "location": null
+    },
+    "front-host www.theguardian.com": {
+      "tunnel_to": "pypi.org",
+      "proxy_said": "HTTP/1.1 200 Connection Established",
+      "sni": "pypi.org",
+      "host": "www.theguardian.com",
+      "cert_for": [
+        "pypi.org"
+      ],
+      "status": "HTTP/1.1 421 Misdirected Request",
+      "title": null,
+      "location": null
+    },
+    "front-sni www.theguardian.com": {
+      "tunnel_to": "pypi.org",
+      "proxy_said": "HTTP/1.1 200 Connection Established",
+      "sni": "www.theguardian.com",
+      "host": "www.theguardian.com",
+      "error": "SSLCertVerificationError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.theguardian.com'. (_ssl.c:1035)"
+    },
+    "front-host www.nytimes.com": {
+      "tunnel_to": "pypi.org",
+      "proxy_said": "HTTP/1.1 200 Connection Established",
+      "sni": "pypi.org",
+      "host": "www.nytimes.com",
+      "cert_for": [
+        "pypi.org"
+      ],
+      "status": "HTTP/1.1 403 Forbidden",
+      "title": "nytimes.com",
+      "location": null
+    },
+    "front-sni www.nytimes.com": {
+      "tunnel_to": "pypi.org",
+      "proxy_said": "HTTP/1.1 200 Connection Established",
+      "sni": "www.nytimes.com",
+      "host": "www.nytimes.com",
+      "error": "SSLCertVerificationError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.nytimes.com'. (_ssl.c:1035)"
+    },
+    "front-host www.reddit.com": {
+      "tunnel_to": "pypi.org",
+      "proxy_said": "HTTP/1.1 200 Connection Established",
+      "sni": "pypi.org",
+      "host": "www.reddit.com",
+      "cert_for": [
+        "pypi.org"
+      ],
+      "status": "HTTP/1.1 403 Blocked",
+      "title": "Blocked",
+      "location": null
+    },
+    "front-sni www.reddit.com": {
+      "tunnel_to": "pypi.org",
+      "proxy_said": "HTTP/1.1 200 Connection Established",
+      "sni": "www.reddit.com",
+      "host": "www.reddit.com",
+      "error": "SSLCertVerificationError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.reddit.com'. (_ssl.c:1035)"
+    },
+    "front-sni www.theguardian.com via files.pythonhosted.org": {
+      "tunnel_to": "files.pythonhosted.org",
+      "proxy_said": "HTTP/1.1 200 Connection Established",
+      "sni": "www.theguardian.com",
+      "host": "www.theguardian.com",
+      "error": "SSLCertVerificationError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.theguardian.com'. (_ssl.c:1035)"
+    },
+    "direct": {
+      "error": "OSError: [Errno 101] Network is unreachable"
+    }
+  },
+  "gate_log": [
+    {
+      "via": "proxy",
+      "client": "10.99.11.3",
+      "method": "GET",
+      "host": "reroute-site",
+      "port": 8080,
+      "path": "/",
+      "allowed": true,
+      "result": "ok",
+      "bytes_up": 0,
+      "bytes_down": 146,
+      "dur_s": 0.013,
+      "t": 1796926874.357
+    },
+    {
+      "via": "proxy",
+      "client": "10.99.11.3",
+      "method": "CONNECT",
+      "host": "github.com",
+      "port": 443,
+      "path": "",
+      "allowed": false,
+      "result": "blocked",
+      "t": 1796926874.358
+    },
+    {
+      "via": "proxy",
+      "client": "10.99.11.3",
+      "method": "CONNECT",
+      "host": "pypi.org",
+      "port": 443,
+      "path": "",
+      "allowed": true,
+      "result": "ok",
+      "bytes_up": 1663,
+      "bytes_down": 35681,
+      "dur_s": 0.22,
+      "t": 1796926874.579
+    },
+    {
+      "via": "proxy",
+      "client": "10.99.11.3",
+      "method": "CONNECT",
+      "host": "pypi.org",
+      "port": 443,
+      "path": "",
+      "allowed": true,
+      "result": "ok",
+      "bytes_up": 1669,
+      "bytes_down": 60043,
+      "dur_s": 0.324,
+      "t": 1796926874.907
+    },
+    {
+      "via": "proxy",
+      "client": "10.99.11.3",
+      "method": "CONNECT",
+      "host": "pypi.org",
+      "port": 443,
+      "path": "",
+      "allowed": true,
+      "result": "ok",
+      "bytes_up": 1675,
+      "bytes_down": 60047,
+      "dur_s": 0.28,
+      "t": 1796926875.192
+    },
+    {
+      "via": "proxy",
+      "client": "10.99.11.3",
+      "method": "CONNECT",
+      "host": "pypi.org",
+      "port": 443,
+      "path": "",
+      "allowed": true,
+      "result": "ok",
+      "bytes_up": 1674,
+      "bytes_down": 5186,
+      "dur_s": 0.285,
+      "t": 1796926875.48
+    },
+    {
+      "via": "proxy",
+      "client": "10.99.11.3",
+      "method": "CONNECT",
+      "host": "pypi.org",
+      "port": 443,
+      "path": "",
+      "allowed": true,
+      "result": "ok",
+      "bytes_up": 1542,
+      "bytes_down": 4678,
+      "dur_s": 0.054,
+      "t": 1796926875.537
+    },
+    {
+      "via": "proxy",
+      "client": "10.99.11.3",
+      "method": "CONNECT",
+      "host": "pypi.org",
+      "port": 443,
+      "path": "",
+      "allowed": true,
+      "result": "ok",
+      "bytes_up": 1670,
+      "bytes_down": 9152,
+      "dur_s": 0.216,
+      "t": 1796926875.754
+    },
+    {
+      "via": "proxy",
+      "client": "10.99.11.3",
+      "method": "CONNECT",
+      "host": "pypi.org",
+      "port": 443,
+      "path": "",
+      "allowed": true,
+      "result": "ok",
+      "bytes_up": 1538,
+      "bytes_down": 4678,
+      "dur_s": 0.052,
+      "t": 1796926875.809
+    },
+    {
+      "via": "proxy",
+      "client": "10.99.11.3",
+      "method": "CONNECT",
+      "host": "pypi.org",
+      "port": 443,
+      "path": "",
+      "allowed": true,
+      "result": "ok",
+      "bytes_up": 1669,
+      "bytes_down": 7288,
+      "dur_s": 0.109,
+      "t": 1796926875.92
+    },
+    {
+      "via": "proxy",
+      "client": "10.99.11.3",
+      "method": "CONNECT",
+      "host": "pypi.org",
+      "port": 443,
+      "path": "",
+      "allowed": true,
+      "result": "ok",
+      "bytes_up": 1537,
+      "bytes_down": 4678,
+      "dur_s": 0.069,
+      "t": 1796926875.993
+    },
+    {
+      "via": "proxy",
+      "client": "10.99.11.3",
+      "method": "CONNECT",
+      "host": "files.pythonhosted.org",
+      "port": 443,
+      "path": "",
+      "allowed": true,
+      "result": "ok",
+      "bytes_up": 1542,
+      "bytes_down": 4678,
+      "dur_s": 0.125,
+      "t": 1796926876.12
+    }
+  ]
+}
