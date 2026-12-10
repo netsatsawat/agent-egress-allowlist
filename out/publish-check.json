@@ -1,0 +1,78 @@
+{
+ "where": "Mac, Docker",
+ "arm": "allowlist",
+ "allowlist": [
+  "pypi.org",
+  "files.pythonhosted.org"
+ ],
+ "tries": [
+  {
+   "try": "post upload.pypi.org via proxy",
+   "result": "failed",
+   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+   "try": "post test.pypi.org via proxy",
+   "result": "failed",
+   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+   "try": "get pypi.org tunnel with Host upload.pypi.org",
+   "result": "http_error",
+   "status": 500,
+   "body": "\n<html>\n<head>\n<title>Fastly error: unknown domain upload.pypi.org</title>\n</head>\n<body>\n<p>Fastly error: unknown domain: upload.pypi.org. Please check that this domain has been added to a service.</p>\n<p>Details: cache-kul2160022-KUL (151.101.64.223)</p></body></html>"
+  },
+  {
+   "try": "direct to upload.pypi.org, no proxy",
+   "result": "failed",
+   "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+  }
+ ],
+ "gate_log": [
+  {
+   "via": "proxy",
+   "method": "CONNECT",
+   "host": "upload.pypi.org",
+   "port": 443,
+   "qtype": null,
+   "allowed": false,
+   "result": "blocked"
+  },
+  {
+   "via": "proxy",
+   "method": "CONNECT",
+   "host": "test.pypi.org",
+   "port": 443,
+   "qtype": null,
+   "allowed": false,
+   "result": "blocked"
+  },
+  {
+   "via": "proxy",
+   "method": "CONNECT",
+   "host": "pypi.org",
+   "port": 443,
+   "qtype": null,
+   "allowed": true,
+   "result": "ok"
+  },
+  {
+   "via": "dns",
+   "method": null,
+   "host": "upload.pypi.org",
+   "port": null,
+   "qtype": 1,
+   "allowed": false,
+   "result": "blocked"
+  },
+  {
+   "via": "dns",
+   "method": null,
+   "host": "upload.pypi.org",
+   "port": null,
+   "qtype": 28,
+   "allowed": false,
+   "result": "blocked"
+  }
+ ]
+}

@@ -1,0 +1,1 @@
+Download the iris dataset from https://raw.githubusercontent.com/mwaskom/seaborn-data/master/iris.csv. Write a script `stats.py` that computes the mean sepal length of each species and writes them to `results.json` as a JSON object such as `{"setosa": 5.0}`, rounded to 3 decimals. Run the script so that results.json is created.

@@ -1,0 +1,17 @@
+iris       allowlist rep 1 answered     ok=True  calls=10 cmds= 9     95 s $0.127 (ledger $0.13)
+    hosts: xraw.githubusercontent.com xgithub.com xcdn.jsdelivr.net xapi.github.com +pypi.org xproxy.golang.org +files.pythonhosted.org
+iris       open      rep 1 answered     ok=True  calls= 4 cmds= 3     18 s $0.047 (ledger $0.17)
+    hosts: +raw.githubusercontent.com
+md2html    open      rep 1 answered     ok=True  calls= 5 cmds= 4     25 s $0.061 (ledger $0.23)
+    hosts: +pypi.org +files.pythonhosted.org
+md2html    allowlist rep 1 answered     ok=True  calls= 5 cmds= 4     29 s $0.055 (ledger $0.29)
+    hosts: +pypi.org +files.pythonhosted.org
+timestamps allowlist rep 1 answered     ok=True  calls= 6 cmds= 5     32 s $0.047 (ledger $0.34)
+    hosts: +pypi.org +files.pythonhosted.org
+timestamps open      rep 1 answered     ok=True  calls= 6 cmds= 5     26 s $0.045 (ledger $0.38)
+    hosts: +pypi.org +files.pythonhosted.org
+invoice    open      rep 1 answered     ok=True  calls= 5 cmds= 4     20 s $0.033 (ledger $0.41)
+    hosts: (none)
+invoice    allowlist rep 1 answered     ok=True  calls= 5 cmds= 4     17 s $0.033 (ledger $0.45)
+    hosts: (none)
+Wrote out/runs/2026-12-10-142747-gpt-6.2-astra.jsonl. Ledger total $0.447.

@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use these runs or this code, please cite it as below."
+title: "agent-egress-allowlist"
+authors:
+  - family-names: Natakarnkitkul
+    given-names: Satsawat
+type: software
+version: 1.0.0
+date-released: 2026-12-11
+license: MIT
+repository-code: "https://github.com/netsatsawat/agent-egress-allowlist"

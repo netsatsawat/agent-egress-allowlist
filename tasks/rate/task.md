@@ -1,0 +1,1 @@
+Get the latest euro to Thai baht exchange rate from the Frankfurter API at https://api.frankfurter.dev/v1/latest?from=EUR&to=THB. Save it to `rate.json` as `{"date": "YYYY-MM-DD", "eur_thb": 36.5}`, using the rate and the date that the API gives.

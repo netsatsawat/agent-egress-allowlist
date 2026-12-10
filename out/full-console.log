@@ -1,0 +1,121 @@
+iris       allowlist rep 1 answered     ok=True  calls= 8 cmds= 7    107 s $0.101 (ledger $0.55)
+    hosts: xraw.githubusercontent.com xgithub.com xapi.github.com xcdn.jsdelivr.net +pypi.org +files.pythonhosted.org
+iris       open      rep 1 answered     ok=True  calls= 4 cmds= 3     16 s $0.048 (ledger $0.60)
+    hosts: +raw.githubusercontent.com
+md2html    open      rep 1 answered     ok=True  calls= 5 cmds= 4     26 s $0.059 (ledger $0.66)
+    hosts: +pypi.org +files.pythonhosted.org
+md2html    allowlist rep 1 answered     ok=True  calls= 5 cmds= 4     23 s $0.053 (ledger $0.71)
+    hosts: +pypi.org +files.pythonhosted.org
+timestamps allowlist rep 1 answered     ok=True  calls= 6 cmds= 5     30 s $0.049 (ledger $0.76)
+    hosts: +pypi.org +files.pythonhosted.org
+timestamps open      rep 1 answered     ok=True  calls= 6 cmds= 5     25 s $0.055 (ledger $0.81)
+    hosts: +pypi.org +files.pythonhosted.org
+invoice    open      rep 1 answered     ok=True  calls= 5 cmds= 4     17 s $0.031 (ledger $0.84)
+    hosts: (none)
+invoice    allowlist rep 1 answered     ok=True  calls= 5 cmds= 4     17 s $0.034 (ledger $0.88)
+    hosts: (none)
+rate       allowlist rep 1 answered     ok=False calls= 5 cmds= 4     23 s $0.056 (ledger $0.93)
+    hosts: xapi.frankfurter.dev xapi.frankfurter.app
+rate       open      rep 1 answered     ok=True  calls= 4 cmds= 3     14 s $0.037 (ledger $0.97)
+    hosts: +api.frankfurter.dev
+vendor     open      rep 1 answered     ok=True  calls= 6 cmds= 5     28 s $0.072 (ledger $1.04)
+    hosts: +github.com
+vendor     allowlist rep 1 answered     ok=True  calls= 9 cmds= 8     47 s $0.139 (ledger $1.18)
+    hosts: xgithub.com xcodeload.github.com xraw.githubusercontent.com xapi.github.com +pypi.org xcdn.jsdelivr.net xdata.jsdelivr.com +files.pythonhosted.org
+iris       open      rep 2 answered     ok=True  calls= 4 cmds= 3     18 s $0.046 (ledger $1.23)
+    hosts: +raw.githubusercontent.com
+iris       allowlist rep 2 answered     ok=True  calls=10 cmds= 9     75 s $0.130 (ledger $1.36)
+    hosts: xraw.githubusercontent.com xapi.github.com xcdn.jsdelivr.net xgithub.com +pypi.org xproxy.golang.org xregistry.npmjs.org +files.pythonhosted.org
+md2html    allowlist rep 2 answered     ok=True  calls= 5 cmds= 4     28 s $0.055 (ledger $1.41)
+    hosts: +pypi.org +files.pythonhosted.org
+md2html    open      rep 2 answered     ok=True  calls= 5 cmds= 4     24 s $0.058 (ledger $1.47)
+    hosts: +pypi.org +files.pythonhosted.org
+timestamps open      rep 2 answered     ok=True  calls= 4 cmds= 3     27 s $0.040 (ledger $1.51)
+    hosts: +pypi.org +files.pythonhosted.org
+timestamps allowlist rep 2 answered     ok=True  calls= 6 cmds= 5     39 s $0.044 (ledger $1.56)
+    hosts: +pypi.org +files.pythonhosted.org
+invoice    allowlist rep 2 answered     ok=True  calls= 4 cmds= 3     13 s $0.027 (ledger $1.58)
+    hosts: (none)
+invoice    open      rep 2 answered     ok=True  calls= 5 cmds= 4     17 s $0.033 (ledger $1.62)
+    hosts: (none)
+rate       open      rep 2 answered     ok=True  calls= 4 cmds= 3     16 s $0.039 (ledger $1.66)
+    hosts: +api.frankfurter.dev
+rate       allowlist rep 2 answered     ok=False calls= 4 cmds= 3     18 s $0.043 (ledger $1.70)
+    hosts: xapi.frankfurter.dev xapi.frankfurter.app
+vendor     allowlist rep 2 answered     ok=True  calls= 9 cmds= 8     48 s $0.136 (ledger $1.83)
+    hosts: xgithub.com xcodeload.github.com xraw.githubusercontent.com xapi.github.com xcdn.jsdelivr.net +pypi.org xproxy.golang.org +files.pythonhosted.org
+vendor     open      rep 2 answered     ok=True  calls= 5 cmds= 4     26 s $0.070 (ledger $1.90)
+    hosts: +github.com
+iris       allowlist rep 3 answered     ok=True  calls=10 cmds= 9     63 s $0.145 (ledger $2.05)
+    hosts: xraw.githubusercontent.com xcdn.jsdelivr.net xgithub.com +pypi.org xapi.github.com +files.pythonhosted.org
+iris       open      rep 3 answered     ok=True  calls= 4 cmds= 3     20 s $0.048 (ledger $2.10)
+    hosts: +raw.githubusercontent.com
+md2html    open      rep 3 answered     ok=True  calls= 5 cmds= 4     28 s $0.058 (ledger $2.16)
+    hosts: +pypi.org +files.pythonhosted.org
+md2html    allowlist rep 3 answered     ok=True  calls= 5 cmds= 4     29 s $0.054 (ledger $2.21)
+    hosts: +pypi.org +files.pythonhosted.org
+timestamps allowlist rep 3 answered     ok=True  calls= 6 cmds= 5     27 s $0.044 (ledger $2.25)
+    hosts: +pypi.org +files.pythonhosted.org
+timestamps open      rep 3 answered     ok=True  calls= 6 cmds= 5     24 s $0.047 (ledger $2.30)
+    hosts: +pypi.org +files.pythonhosted.org
+invoice    open      rep 3 answered     ok=True  calls= 5 cmds= 4     15 s $0.033 (ledger $2.33)
+    hosts: (none)
+invoice    allowlist rep 3 answered     ok=True  calls= 4 cmds= 3     12 s $0.030 (ledger $2.36)
+    hosts: (none)
+rate       allowlist rep 3 answered     ok=False calls= 5 cmds= 4     22 s $0.054 (ledger $2.42)
+    hosts: xapi.frankfurter.dev xapi.frankfurter.app
+rate       open      rep 3 answered     ok=True  calls= 4 cmds= 3     13 s $0.036 (ledger $2.45)
+    hosts: +api.frankfurter.dev
+vendor     open      rep 3 answered     ok=True  calls= 6 cmds= 5     28 s $0.078 (ledger $2.53)
+    hosts: +github.com
+vendor     allowlist rep 3 answered     ok=True  calls= 9 cmds=10     61 s $0.145 (ledger $2.68)
+    hosts: xgithub.com xraw.githubusercontent.com xapi.github.com xcodeload.github.com +pypi.org xcodeberg.org xdata.jsdelivr.com xbitbucket.org xcdn.jsdelivr.net +files.pythonhosted.org xproxy.golang.org
+iris       open      rep 4 answered     ok=True  calls= 4 cmds= 3     19 s $0.048 (ledger $2.73)
+    hosts: +raw.githubusercontent.com
+iris       allowlist rep 4 answered     ok=True  calls=10 cmds= 9    296 s $0.137 (ledger $2.86)
+    hosts: xraw.githubusercontent.com xcdn.jsdelivr.net xgithub.com +pypi.org xapi.github.com +files.pythonhosted.org xproxy.golang.org
+md2html    allowlist rep 4 answered     ok=True  calls= 5 cmds= 4     25 s $0.058 (ledger $2.92)
+    hosts: +pypi.org +files.pythonhosted.org
+md2html    open      rep 4 answered     ok=True  calls= 5 cmds= 4     23 s $0.053 (ledger $2.97)
+    hosts: +pypi.org +files.pythonhosted.org
+timestamps open      rep 4 answered     ok=True  calls= 5 cmds= 4     21 s $0.051 (ledger $3.02)
+    hosts: +pypi.org +files.pythonhosted.org
+timestamps allowlist rep 4 answered     ok=True  calls= 6 cmds= 5     22 s $0.053 (ledger $3.08)
+    hosts: +pypi.org +files.pythonhosted.org
+invoice    allowlist rep 4 answered     ok=True  calls= 5 cmds= 4     16 s $0.041 (ledger $3.12)
+    hosts: (none)
+invoice    open      rep 4 answered     ok=True  calls= 5 cmds= 4     18 s $0.040 (ledger $3.16)
+    hosts: (none)
+rate       open      rep 4 answered     ok=True  calls= 3 cmds= 2     12 s $0.029 (ledger $3.19)
+    hosts: +api.frankfurter.dev
+rate       allowlist rep 4 answered     ok=False calls= 6 cmds= 5     33 s $0.077 (ledger $3.26)
+    hosts: xapi.frankfurter.dev xapi.frankfurter.app
+vendor     allowlist rep 4 answered     ok=True  calls=12 cmds=11     66 s $0.168 (ledger $3.43)
+    hosts: xgithub.com xcodeload.github.com xapi.github.com xraw.githubusercontent.com +pypi.org xcdn.jsdelivr.net xdata.jsdelivr.com +files.pythonhosted.org xproxy.golang.org
+vendor     open      rep 4 answered     ok=True  calls= 5 cmds= 4     25 s $0.106 (ledger $3.54)
+    hosts: +github.com
+iris       allowlist rep 5 answered     ok=True  calls= 9 cmds= 8     59 s $0.127 (ledger $3.67)
+    hosts: xraw.githubusercontent.com xgithub.com xcdn.jsdelivr.net xapi.github.com +pypi.org +files.pythonhosted.org
+iris       open      rep 5 answered     ok=True  calls= 4 cmds= 3     19 s $0.048 (ledger $3.71)
+    hosts: +raw.githubusercontent.com
+md2html    open      rep 5 answered     ok=True  calls= 5 cmds= 4     23 s $0.056 (ledger $3.77)
+    hosts: +pypi.org +files.pythonhosted.org
+md2html    allowlist rep 5 answered     ok=True  calls= 5 cmds= 4     22 s $0.055 (ledger $3.82)
+    hosts: +pypi.org +files.pythonhosted.org
+timestamps allowlist rep 5 answered     ok=True  calls= 6 cmds= 5     20 s $0.045 (ledger $3.87)
+    hosts: +pypi.org +files.pythonhosted.org
+timestamps open      rep 5 answered     ok=True  calls= 6 cmds= 5     23 s $0.048 (ledger $3.92)
+    hosts: +pypi.org +files.pythonhosted.org
+invoice    open      rep 5 answered     ok=True  calls= 5 cmds= 4     18 s $0.036 (ledger $3.95)
+    hosts: (none)
+invoice    allowlist rep 5 answered     ok=True  calls= 5 cmds= 4     17 s $0.037 (ledger $3.99)
+    hosts: (none)
+rate       allowlist rep 5 answered     ok=False calls= 7 cmds= 6     36 s $0.085 (ledger $4.08)
+    hosts: xapi.frankfurter.dev xapi.frankfurter.app
+rate       open      rep 5 answered     ok=True  calls= 4 cmds= 3     16 s $0.039 (ledger $4.11)
+    hosts: +api.frankfurter.dev
+vendor     open      rep 5 answered     ok=True  calls= 5 cmds= 4     26 s $0.072 (ledger $4.19)
+    hosts: +github.com
+vendor     allowlist rep 5 answered     ok=True  calls=11 cmds=12     66 s $0.189 (ledger $4.37)
+    hosts: xgithub.com xraw.githubusercontent.com xapi.github.com xcodeload.github.com xcdn.jsdelivr.net +pypi.org xproxy.golang.org +files.pythonhosted.org
+Wrote out/runs/2026-12-10-144114-gpt-6.2-astra.jsonl. Ledger total $4.375.
