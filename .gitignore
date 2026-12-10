@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.venv/
+# Written by every run. Your running total starts at $0. Mine is in the README.
+out/spend.json
+out/resolv-*.conf
