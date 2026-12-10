@@ -5,5 +5,7 @@ authors:
   - family-names: Natakarnkitkul
     given-names: Satsawat
 type: software
+version: 1.0.0
+date-released: 2026-12-11
 license: MIT
 repository-code: "https://github.com/netsatsawat/agent-egress-allowlist"
